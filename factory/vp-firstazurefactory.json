@@ -1,0 +1,16 @@
+{
+	"name": "vp-firstazurefactory",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "f7c6c1b4-77d8-468a-ba26-c0259a7143cc",
+		"tenantId": "4849a921-092c-47fc-9d20-a82d15635786"
+	}
+}
